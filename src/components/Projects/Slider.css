@@ -1,0 +1,63 @@
+
+
+.sec2 {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform-style: preserve-3d;
+    background-color: rgba(1, 1, 50, 0.641);
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.box {
+    width: 100vw;
+    height: 70em;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: relative;
+    transform-style: preserve-3d;
+    perspective: 500px;
+}
+
+.box .card {
+    position: absolute;
+    transform-style: preserve-3d;
+    top: calc(50% - 300px);
+    left: calc(50% - 125px);
+    height: 500px;
+    width: 350px;
+    transition: transform 1.2s ease, opacity 1.2s ease, z-index 1.2s ease;
+    /* background: #fff; */
+    box-shadow: 0 0 50px rgba(15, 2, 70, 0.5);
+    transform-origin: bottom;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -webkit-box-reflect: below 1px linear-gradient(to bottom, rgba(255, 255, 255, 0.6), transparent 75%);
+}
+.box .card .item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 20px;
+    width: calc(100% + 25px);
+    height: calc(100% + 75px);
+    background-color: rgba(2, 2, 47, 0.867);
+    font-size: 35px;
+}
+
+.card img {
+    padding-top: 5px;
+    height: 300px;
+    width: 250px;
+}
+
+.projectText {
+    font-size: 15px;
+}

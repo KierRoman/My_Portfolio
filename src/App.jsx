@@ -5,6 +5,7 @@ import Projects from "./components/Projects/Projects.jsx";
 import Hero from "./components/Hero/Hero.jsx";
 import AboutMe from "./components/AboutMe/AboutMe.jsx";
 import Footer from "./components/Footer/Footer.jsx"
+import Slider from "./components/Projects/Slider.jsx";
 
 function App() {
   
@@ -14,7 +15,7 @@ function App() {
       <Header />
       <Hero />
       <AboutMe />
-      <Projects />
+      <Slider />
       <Footer />
     </>
   );
